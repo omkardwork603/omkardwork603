@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Omkar Deshmukh</h1>
-<h3 align="center">A passionate PHP Developer from India</h3>
+<h3 align="center">A passionate React Developer from India</h3>
 
 <img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
 
@@ -7,9 +7,9 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🔭 I’m currently looking for a job **| Laravel Developer | E-Commerce | Inventory Management | Real-Time Systems | REST API Backend**
+- 🔭 I’m currently looking for a job **| React Developer | E-Commerce | Real-Time Systems | REST API**
 
-- 🌱 I’m Learning growing person **laravel**
+- 🌱 I’m Learning growing person **React**
 
 - 📫 How to reach me **omkard603@gmail.com**
 
